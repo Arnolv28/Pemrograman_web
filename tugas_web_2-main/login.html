@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookspace — Masuk Akun</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">B</span>
+        Bookspace
+      </a>
+      <nav>
+        <a href="index.html">Beranda</a>
+        <a href="buku.html">Daftar Buku</a>
+        <a href="pembelian.html">
+          Keranjang <span class="badge-count jumlahKeranjang">0</span>
+        </a>
+        <a href="tentang.html">Tentang</a>
+        <span id="navAuth" class="nav-auth"></span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container-section" id="authSection">
+    <div class="auth-wrapper">
+      <div class="auth-card">
+        <div id="authForms">
+          <div class="page-header" style="text-align: center; margin-bottom: 18px;">
+            <p class="label">Akun Member</p>
+            <h1 style="font-size: 26px;">Selamat Datang</h1>
+            <p class="deskripsi">Masuk atau buat akun baru untuk mulai berbelanja.</p>
+          </div>
+
+          <div class="auth-tabs">
+            <button type="button" class="auth-tab active" data-target="formLogin">Masuk</button>
+            <button type="button" class="auth-tab" data-target="formRegister">Daftar</button>
+          </div>
+
+          <form id="formLogin" class="auth-form active">
+            <div class="form-group">
+              <label for="loginEmail">Email</label>
+              <input type="email" id="loginEmail" placeholder="user@bookspace.id" required>
+            </div>
+            <div class="form-group">
+              <label for="loginPassword">Kata Sandi</label>
+              <input type="password" id="loginPassword" placeholder="Masukkan kata sandi" required>
+            </div>
+            <button type="submit" class="btn full">Masuk Sekarang</button>
+            <div class="demo-box">
+              <strong>Akun demo siap pakai:</strong><br>
+              Email: <code>user@bookspace.id</code><br>
+              Kata sandi: <code>123456</code>
+            </div>
+          </form>
+
+          <form id="formRegister" class="auth-form">
+            <div class="form-group">
+              <label for="regNama">Nama Lengkap</label>
+              <input type="text" id="regNama" placeholder="Masukkan nama lengkap" required>
+            </div>
+            <div class="form-group">
+              <label for="regEmail">Email</label>
+              <input type="email" id="regEmail" placeholder="nama@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="regPassword">Kata Sandi (min. 6 karakter)</label>
+              <input type="password" id="regPassword" placeholder="Buat kata sandi" required>
+            </div>
+            <button type="submit" class="btn full">Buat Akun</button>
+          </form>
+        </div>
+
+        <div id="profileView" class="profile-card" style="display: none;">
+          <div class="profile-avatar" id="profileAvatar">U</div>
+          <h2 id="profileNama">Nama Pengguna</h2>
+          <p id="profileEmail">email@bookspace.id</p>
+          <a href="buku.html" class="btn full">Lihat Daftar Buku</a>
+          <a href="pembelian.html" class="btn btn-secondary full">Buka Keranjang</a>
+          <button type="button" id="btnLogoutProfile" class="btn btn-outline full">Keluar dari Akun</button>
+        </div>
+
+        <div id="pesanAuth" class="alert" role="status"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Bookspace. Seluruh hak cipta dilindungi.</p>
+  </footer>
+</body>
+</html>

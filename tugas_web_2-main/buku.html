@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookspace — Daftar Buku</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">B</span>
+        Bookspace
+      </a>
+      <nav>
+        <a href="index.html">Beranda</a>
+        <a href="buku.html" class="active">Daftar Buku</a>
+        <a href="pembelian.html">
+          Keranjang <span class="badge-count jumlahKeranjang">0</span>
+        </a>
+        <a href="tentang.html">Tentang</a>
+        <span id="navAuth" class="nav-auth"></span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container-section">
+    <div class="page-header">
+      <p class="label">Koleksi Buku</p>
+      <h1>Daftar Buku</h1>
+      <p class="deskripsi">Cari berdasarkan judul, penulis, atau filter kategori sesuai bacaan favoritmu.</p>
+    </div>
+
+    <div class="filter-area">
+      <input type="text" id="cariBuku" placeholder="Cari judul buku atau nama penulis...">
+      <select id="filterKategori">
+        <option value="Semua">Semua Kategori</option>
+        <option value="Novel">Novel</option>
+        <option value="Fiksi">Fiksi</option>
+        <option value="Pengembangan Diri">Pengembangan Diri</option>
+      </select>
+    </div>
+
+    <p id="jumlahHasil" class="result-info"></p>
+    <div id="daftarBuku" class="product-grid"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Bookspace. Seluruh hak cipta dilindungi.</p>
+  </footer>
+</body>
+</html>
